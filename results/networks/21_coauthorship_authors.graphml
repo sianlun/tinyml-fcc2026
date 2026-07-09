@@ -1,0 +1,1481 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns
+         http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+<!-- Created by igraph -->
+  <key id="g_alpha" for="graph" attr.name="alpha" attr.type="double"/>
+  <key id="g_ylim" for="graph" attr.name="ylim" attr.type="double"/>
+  <key id="g_xlim" for="graph" attr.name="xlim" attr.type="double"/>
+  <key id="g_rescale" for="graph" attr.name="rescale" attr.type="boolean"/>
+  <key id="g_asp" for="graph" attr.name="asp" attr.type="double"/>
+  <key id="g_layout" for="graph" attr.name="layout" attr.type="double"/>
+  <key id="g_main" for="graph" attr.name="main" attr.type="string"/>
+  <key id="v_name" for="node" attr.name="name" attr.type="string"/>
+  <key id="v_deg" for="node" attr.name="deg" attr.type="double"/>
+  <key id="v_size" for="node" attr.name="size" attr.type="double"/>
+  <key id="v_label.cex" for="node" attr.name="label.cex" attr.type="double"/>
+  <key id="v_color" for="node" attr.name="color" attr.type="string"/>
+  <key id="v_community" for="node" attr.name="community" attr.type="double"/>
+  <key id="v_label.dist" for="node" attr.name="label.dist" attr.type="double"/>
+  <key id="v_frame.color" for="node" attr.name="frame.color" attr.type="string"/>
+  <key id="v_label.color" for="node" attr.name="label.color" attr.type="string"/>
+  <key id="v_label.font" for="node" attr.name="label.font" attr.type="double"/>
+  <key id="v_label" for="node" attr.name="label" attr.type="string"/>
+  <key id="e_num" for="edge" attr.name="num" attr.type="double"/>
+  <key id="e_width" for="edge" attr.name="width" attr.type="double"/>
+  <key id="e_color" for="edge" attr.name="color" attr.type="string"/>
+  <key id="e_lty" for="edge" attr.name="lty" attr.type="double"/>
+  <key id="e_weight" for="edge" attr.name="weight" attr.type="double"/>
+  <key id="e_curved" for="edge" attr.name="curved" attr.type="boolean"/>
+  <graph id="G" edgedefault="undirected">
+    <data key="g_alpha">0.5</data>
+    <data key="g_ylim">-1</data>
+    <data key="g_xlim">-1</data>
+    <data key="g_rescale">true</data>
+    <data key="g_asp">0</data>
+    <data key="g_layout">0.191267562665319</data>
+    <data key="g_main">Co-authorship Network (Authors)</data>
+    <node id="n0">
+      <data key="v_name">baik s</data>
+      <data key="v_deg">33</data>
+      <data key="v_size">20</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#E41A1C80</data>
+      <data key="v_community">1</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">baik s</data>
+    </node>
+    <node id="n1">
+      <data key="v_name">khan s</data>
+      <data key="v_deg">25</data>
+      <data key="v_size">15.1515151515152</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#E41A1C80</data>
+      <data key="v_community">1</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">khan s</data>
+    </node>
+    <node id="n2">
+      <data key="v_name">ullah a</data>
+      <data key="v_deg">31</data>
+      <data key="v_size">18.7878787878788</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#E41A1C80</data>
+      <data key="v_community">1</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">ullah a</data>
+    </node>
+    <node id="n3">
+      <data key="v_name">ancilotto a</data>
+      <data key="v_deg">15</data>
+      <data key="v_size">9.09090909090909</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#377EB880</data>
+      <data key="v_community">2</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">ancilotto a</data>
+    </node>
+    <node id="n4">
+      <data key="v_name">deng s</data>
+      <data key="v_deg">19</data>
+      <data key="v_size">11.5151515151515</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#4DAF4A80</data>
+      <data key="v_community">3</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">deng s</data>
+    </node>
+    <node id="n5">
+      <data key="v_name">farella e</data>
+      <data key="v_deg">15</data>
+      <data key="v_size">9.09090909090909</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#377EB880</data>
+      <data key="v_community">2</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">farella e</data>
+    </node>
+    <node id="n6">
+      <data key="v_name">khan n</data>
+      <data key="v_deg">26</data>
+      <data key="v_size">15.7575757575758</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#E41A1C80</data>
+      <data key="v_community">1</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">khan n</data>
+    </node>
+    <node id="n7">
+      <data key="v_name">muhammad k</data>
+      <data key="v_deg">26</data>
+      <data key="v_size">15.7575757575758</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#E41A1C80</data>
+      <data key="v_community">1</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">muhammad k</data>
+    </node>
+    <node id="n8">
+      <data key="v_name">paissan f</data>
+      <data key="v_deg">15</data>
+      <data key="v_size">9.09090909090909</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#377EB880</data>
+      <data key="v_community">2</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">paissan f</data>
+    </node>
+    <node id="n9">
+      <data key="v_name">adam m</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">adam m</data>
+    </node>
+    <node id="n10">
+      <data key="v_name">althumali h</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">althumali h</data>
+    </node>
+    <node id="n11">
+      <data key="v_name">amodu o</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">amodu o</data>
+    </node>
+    <node id="n12">
+      <data key="v_name">bukar u</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">bukar u</data>
+    </node>
+    <node id="n13">
+      <data key="v_name">el m k</data>
+      <data key="v_deg">12</data>
+      <data key="v_size">7.27272727272727</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#FF7F0080</data>
+      <data key="v_community">5</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">el m k</data>
+    </node>
+    <node id="n14">
+      <data key="v_name">foufou s</data>
+      <data key="v_deg">12</data>
+      <data key="v_size">7.27272727272727</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#4DAF4A80</data>
+      <data key="v_community">3</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">foufou s</data>
+    </node>
+    <node id="n15">
+      <data key="v_name">gomes s</data>
+      <data key="v_deg">12</data>
+      <data key="v_size">7.27272727272727</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#4DAF4A80</data>
+      <data key="v_community">3</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">gomes s</data>
+    </node>
+    <node id="n16">
+      <data key="v_name">hanapi z</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">hanapi z</data>
+    </node>
+    <node id="n17">
+      <data key="v_name">jarray c</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">jarray c</data>
+    </node>
+    <node id="n18">
+      <data key="v_name">lamaakal i</data>
+      <data key="v_deg">12</data>
+      <data key="v_size">7.27272727272727</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#FF7F0080</data>
+      <data key="v_community">5</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">lamaakal i</data>
+    </node>
+    <node id="n19">
+      <data key="v_name">mahmood r</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">mahmood r</data>
+    </node>
+    <node id="n20">
+      <data key="v_name">maleh y</data>
+      <data key="v_deg">12</data>
+      <data key="v_size">7.27272727272727</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#FF7F0080</data>
+      <data key="v_community">5</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">maleh y</data>
+    </node>
+    <node id="n21">
+      <data key="v_name">molinara m</data>
+      <data key="v_deg">19</data>
+      <data key="v_size">11.5151515151515</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#A6562880</data>
+      <data key="v_community">6</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">molinara m</data>
+    </node>
+    <node id="n22">
+      <data key="v_name">ouahbi i</data>
+      <data key="v_deg">12</data>
+      <data key="v_size">7.27272727272727</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#FF7F0080</data>
+      <data key="v_community">5</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">ouahbi i</data>
+    </node>
+    <node id="n23">
+      <data key="v_name">raja r</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">raja r</data>
+    </node>
+    <node id="n24">
+      <data key="v_name">ria a</data>
+      <data key="v_deg">19</data>
+      <data key="v_size">11.5151515151515</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#A6562880</data>
+      <data key="v_community">6</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">ria a</data>
+    </node>
+    <node id="n25">
+      <data key="v_name">saif f</data>
+      <data key="v_deg">20</data>
+      <data key="v_size">12.1212121212121</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#984EA380</data>
+      <data key="v_community">4</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">saif f</data>
+    </node>
+    <node id="n26">
+      <data key="v_name">ul h i</data>
+      <data key="v_deg">19</data>
+      <data key="v_size">11.5151515151515</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#E41A1C80</data>
+      <data key="v_community">1</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">ul h i</data>
+    </node>
+    <node id="n27">
+      <data key="v_name">ullah f</data>
+      <data key="v_deg">16</data>
+      <data key="v_size">9.6969696969697</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#E41A1C80</data>
+      <data key="v_community">1</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">ullah f</data>
+    </node>
+    <node id="n28">
+      <data key="v_name">wang r</data>
+      <data key="v_deg">12</data>
+      <data key="v_size">7.27272727272727</data>
+      <data key="v_label.cex">1</data>
+      <data key="v_color">#4DAF4A80</data>
+      <data key="v_community">3</data>
+      <data key="v_label.dist">0.7</data>
+      <data key="v_frame.color">#00000080</data>
+      <data key="v_label.color">#00000099</data>
+      <data key="v_label.font">2</data>
+      <data key="v_label">wang r</data>
+    </node>
+    <edge source="n0" target="n1">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n1">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n2">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n2">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n6">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n6">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n6">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n7">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n7">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n7">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n26">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n26">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n27">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n0" target="n27">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n1" target="n6">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n1" target="n6">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n2" target="n7">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n2" target="n7">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n3" target="n5">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n3" target="n5">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n3" target="n5">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n3" target="n8">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n3" target="n8">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n3" target="n8">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n4" target="n14">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n4" target="n14">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n4" target="n15">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n4" target="n15">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n4" target="n28">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n4" target="n28">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n5" target="n8">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n5" target="n8">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n5" target="n8">
+      <data key="e_num">3</data>
+      <data key="e_width">1</data>
+      <data key="e_color">#377EB840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n6" target="n7">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n6" target="n7">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n6" target="n26">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n6" target="n26">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n6" target="n27">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n6" target="n27">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n7" target="n26">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n7" target="n26">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#E41A1C40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n10">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n10">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n11">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n11">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n12">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n12">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n16">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n16">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n9" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n11">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n11">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n12">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n12">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n16">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n16">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n10" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n12">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n12">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n16">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n16">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n11" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n16">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n16">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n12" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n13" target="n18">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n13" target="n18">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n13" target="n20">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n13" target="n20">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n13" target="n22">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n13" target="n22">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n14" target="n15">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n14" target="n15">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n14" target="n28">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n14" target="n28">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n15" target="n28">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n15" target="n28">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#4DAF4A40</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n16" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n16" target="n17">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n16" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n16" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n16" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n16" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n16" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n16" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n17" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n17" target="n19">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n17" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n17" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n17" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n17" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n18" target="n20">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n18" target="n20">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n18" target="n22">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n18" target="n22">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n19" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n19" target="n23">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n19" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n19" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n20" target="n22">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n20" target="n22">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#FF7F0040</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n21" target="n24">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#A6562840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n21" target="n24">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#A6562840</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n23" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+    <edge source="n23" target="n25">
+      <data key="e_num">2</data>
+      <data key="e_width">0.666666666666667</data>
+      <data key="e_color">#984EA340</data>
+      <data key="e_lty">1</data>
+      <data key="e_weight">2.42368688834843</data>
+      <data key="e_curved">false</data>
+    </edge>
+  </graph>
+</graphml>

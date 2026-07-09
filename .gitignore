@@ -1,0 +1,17 @@
+# R
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
+
+# R generated outputs (re-run bibliometric_analysis.R to reproduce)
+results/plots/
+results/M_city_scoped.rdata
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,988 @@
+"","node","degree"
+"smart city","smart city",1
+"internet of things","internet of things",0.744232698094283
+"learning systems","learning systems",0.646940822467402
+"deep learning","deep learning",0.544633901705115
+"machine-learning","machine-learning",0.461384152457372
+"edge computing","edge computing",0.458375125376128
+"edge intelligence","edge intelligence",0.449348044132397
+"edge ai","edge ai",0.319959879638917
+"machine learning","machine learning",0.299899699097292
+"real- time","real- time",0.299899699097292
+"network security","network security",0.280842527582748
+"anomaly detection","anomaly detection",0.234704112337011
+"artificial intelligence","artificial intelligence",0.218655967903711
+"decision making","decision making",0.205616850551655
+"sustainable development","sustainable development",0.205616850551655
+"data privacy","data privacy",0.20160481444333
+"iot","iot",0.181544633901705
+"green computing","green computing",0.16950852557673
+"tiny machine learning","tiny machine learning",0.163490471414243
+"internet","internet",0.162487462387161
+"environmental monitoring","environmental monitoring",0.16148445336008
+"edge detection","edge detection",0.157472417251755
+"big data","big data",0.155466399197593
+"convolutional neural networks","convolutional neural networks",0.154463390170512
+"object recognition","object recognition",0.149448345035105
+"object detection","object detection",0.143430290872618
+"energy efficiency","energy efficiency",0.13741223671013
+"traffic congestion","traffic congestion",0.136409227683049
+"tinyml","tinyml",0.135406218655968
+"behavioral research","behavioral research",0.135406218655968
+"waste management","waste management",0.133400200601805
+"computer architecture","computer architecture",0.133400200601805
+"energy utilization","energy utilization",0.131394182547643
+"edge artificial intelligence","edge artificial intelligence",0.130391173520562
+"objects detection","objects detection",0.127382146439318
+"cost effectiveness","cost effectiveness",0.126379137412237
+"internet of thing","internet of thing",0.124373119358074
+"security systems","security systems",0.124373119358074
+"information management","information management",0.122367101303912
+"urban growth","urban growth",0.122367101303912
+"learning algorithms","learning algorithms",0.119358074222668
+"advanced traffic management systems","advanced traffic management systems",0.118355065195587
+"street traffic control","street traffic control",0.118355065195587
+"embedded systems","embedded systems",0.116349047141424
+"architecture","architecture",0.115346038114343
+"highway traffic control","highway traffic control",0.115346038114343
+"convolutional neural network","convolutional neural network",0.114343029087262
+"reinforcement learnings","reinforcement learnings",0.113340020060181
+"urban transportation","urban transportation",0.106318956870612
+"intelligent systems","intelligent systems",0.103309929789368
+"forecasting","forecasting",0.101303911735206
+"differential privacy","differential privacy",0.0992978936810431
+"privacy-preserving techniques","privacy-preserving techniques",0.0992978936810431
+"cybersecurity","cybersecurity",0.0992978936810431
+"energy","energy",0.0942828485456369
+"traffic management","traffic management",0.0942828485456369
+"reinforcement learning","reinforcement learning",0.0932798395185557
+"convolution","convolution",0.0932798395185557
+"optimization","optimization",0.0912738214643932
+"real time systems","real time systems",0.0892678034102307
+"intelligent transportation systems","intelligent transportation systems",0.0882647943831495
+"privacy preserving","privacy preserving",0.086258776328987
+"intrusion detection","intrusion detection",0.0852557673019057
+"neural networks","neural networks",0.0842527582748245
+"public health","public health",0.0832497492477432
+"urban mobility","urban mobility",0.0832497492477432
+"things","things",0.0812437311935807
+"sensors data","sensors data",0.0812437311935807
+"distributed computer systems","distributed computer systems",0.0812437311935807
+"learning models","learning models",0.0802407221664995
+"digital twin","digital twin",0.0792377131394183
+"low-costs","low-costs",0.0792377131394183
+"network architecture","network architecture",0.078234704112337
+"data communication systems","data communication systems",0.0772316950852558
+"fog computing","fog computing",0.0772316950852558
+"fog","fog",0.0762286860581745
+"mobile edge computing","mobile edge computing",0.0762286860581745
+"intelligent vehicle highway systems","intelligent vehicle highway systems",0.0752256770310933
+"scalability","scalability",0.074222668004012
+"sensitive data","sensitive data",0.074222668004012
+"smart city infrastructure","smart city infrastructure",0.074222668004012
+"cyber security","cyber security",0.0732196589769308
+"electronic waste","electronic waste",0.0712136409227683
+"computer vision","computer vision",0.0712136409227683
+"environmental sustainability","environmental sustainability",0.0712136409227683
+"fault detection","fault detection",0.0702106318956871
+"air quality","air quality",0.0692076228686058
+"low power electronics","low power electronics",0.0692076228686058
+"feature extraction","feature extraction",0.0682046138415246
+"economic and social effects","economic and social effects",0.0672016048144433
+"resource allocation","resource allocation",0.0672016048144433
+"blockchain","blockchain",0.0661985957873621
+"costs","costs",0.0651955867602808
+"differential privacies","differential privacies",0.0651955867602808
+"data transfer","data transfer",0.0641925777331996
+"microcontrollers","microcontrollers",0.0631895687061184
+"motor transportation","motor transportation",0.0621865596790371
+"vehicle detection","vehicle detection",0.0621865596790371
+"real time monitoring","real time monitoring",0.0611835506519559
+"benchmarking","benchmarking",0.0601805416248746
+"optimisations","optimisations",0.0601805416248746
+"framework","framework",0.0591775325977934
+"federated learning","federated learning",0.0591775325977934
+"low power","low power",0.0591775325977934
+"quantisation","quantisation",0.0591775325977934
+"electronic equipment","electronic equipment",0.0591775325977934
+"smart agriculture","smart agriculture",0.0581745235707121
+"waste classification","waste classification",0.0581745235707121
+"highway planning","highway planning",0.0581745235707121
+"intelligence","intelligence",0.0571715145436309
+"threat detection","threat detection",0.0551654964894684
+"memory architecture","memory architecture",0.0541624874623872
+"parking","parking",0.0531594784353059
+"yolo","yolo",0.0531594784353059
+"model compression","model compression",0.0521564694082247
+"computer crime","computer crime",0.0521564694082247
+"environmental protection","environmental protection",0.0521564694082247
+"long short-term memory","long short-term memory",0.0521564694082247
+"transportation routes","transportation routes",0.0521564694082247
+"waste disposal","waste disposal",0.0521564694082247
+"article","article",0.0521564694082247
+"cloud layer","cloud layer",0.0521564694082247
+"conservation of natural resources","conservation of natural resources",0.0521564694082247
+"cost","cost",0.0521564694082247
+"cost benefit analysis","cost benefit analysis",0.0521564694082247
+"cost effective","cost effective",0.0521564694082247
+"data analysis","data analysis",0.0521564694082247
+"data mining","data mining",0.0521564694082247
+"e-waste","e-waste",0.0521564694082247
+"e-wastes","e-wastes",0.0521564694082247
+"edge layer processing","edge layer processing",0.0521564694082247
+"edge-ai","edge-ai",0.0521564694082247
+"environmentally safe","environmentally safe",0.0521564694082247
+"fog layer processing","fog layer processing",0.0521564694082247
+"human","human",0.0521564694082247
+"human resource management","human resource management",0.0521564694082247
+"integrating intelligence","integrating intelligence",0.0521564694082247
+"integration","integration",0.0521564694082247
+"latent period","latent period",0.0521564694082247
+"low power wide area network","low power wide area network",0.0521564694082247
+"lpwan","lpwan",0.0521564694082247
+"network analysis","network analysis",0.0521564694082247
+"oscillators (electronic)","oscillators (electronic)",0.0521564694082247
+"payment gateway","payment gateway",0.0521564694082247
+"physical parameters","physical parameters",0.0521564694082247
+"procedures","procedures",0.0521564694082247
+"quantitative analysis","quantitative analysis",0.0521564694082247
+"recycling","recycling",0.0521564694082247
+"safe disposals","safe disposals",0.0521564694082247
+"standardization","standardization",0.0521564694082247
+"sustainability","sustainability",0.0521564694082247
+"valuable metals","valuable metals",0.0521564694082247
+"waste electrical","waste electrical",0.0521564694082247
+"wastes","wastes",0.0521564694082247
+"weee recovery and management","weee recovery and management",0.0521564694082247
+"program processors","program processors",0.0511534603811434
+"realtime traffic","realtime traffic",0.0511534603811434
+"distributed learning","distributed learning",0.0501504513540622
+"random access storage","random access storage",0.0501504513540622
+"low latency","low latency",0.0491474423269809
+"response time (computer systems)","response time (computer systems)",0.0491474423269809
+"privacy-preserving ai","privacy-preserving ai",0.0481444332998997
+"short term memory","short term memory",0.0481444332998997
+"solid wastes","solid wastes",0.0481444332998997
+"urban air quality","urban air quality",0.0481444332998997
+"smart phones","smart phones",0.0471414242728185
+"cloud-computing","cloud-computing",0.0471414242728185
+"energy-consumption","energy-consumption",0.0471414242728185
+"signal processing","signal processing",0.0471414242728185
+"traffic management systems","traffic management systems",0.0471414242728185
+"challenges","challenges",0.0461384152457372
+"6g network","6g network",0.0461384152457372
+"block-chain","block-chain",0.0461384152457372
+"graphic methods","graphic methods",0.0461384152457372
+"audio acoustics","audio acoustics",0.045135406218656
+"ecosystems","ecosystems",0.045135406218656
+"industrial internet of thing","industrial internet of thing",0.045135406218656
+"privacy preservation","privacy preservation",0.045135406218656
+"vehicles","vehicles",0.045135406218656
+"agriculture","agriculture",0.0441323971915747
+"complex networks","complex networks",0.0441323971915747
+"computer hardware","computer hardware",0.0441323971915747
+"smart parking","smart parking",0.0441323971915747
+"communications networks","communications networks",0.0431293881644935
+"computational resources","computational resources",0.0431293881644935
+"decentralised","decentralised",0.0431293881644935
+"urban environments","urban environments",0.0431293881644935
+"management","management",0.0421263791374122
+"computer privacy","computer privacy",0.0421263791374122
+"critical component","critical component",0.0421263791374122
+"faults detection","faults detection",0.0421263791374122
+"predictive analytics","predictive analytics",0.0421263791374122
+"air quality monitoring","air quality monitoring",0.041123370110331
+"computational efficiency","computational efficiency",0.041123370110331
+"distributed machine learning","distributed machine learning",0.041123370110331
+"smart agricultures","smart agricultures",0.041123370110331
+"neural-networks","neural-networks",0.0401203610832497
+"decision trees","decision trees",0.0401203610832497
+"privacy protection","privacy protection",0.0401203610832497
+"urban areas","urban areas",0.0401203610832497
+"networks","networks",0.0391173520561685
+"classification (of information)","classification (of information)",0.0391173520561685
+"natural language processing systems","natural language processing systems",0.0391173520561685
+"system","system",0.0381143430290873
+"5g mobile communication systems","5g mobile communication systems",0.0381143430290873
+"roads and streets","roads and streets",0.0381143430290873
+"aiot","aiot",0.037111334002006
+"public services","public services",0.037111334002006
+"automation","automation",0.0361083249749248
+"computation theory","computation theory",0.0361083249749248
+"urban planning","urban planning",0.0361083249749248
+"battery life","battery life",0.0351053159478435
+"convolutional networks","convolutional networks",0.0351053159478435
+"aerial vehicle","aerial vehicle",0.0351053159478435
+"aerial video","aerial video",0.0351053159478435
+"aerial video analytic","aerial video analytic",0.0351053159478435
+"aircraft detection","aircraft detection",0.0351053159478435
+"antennas","antennas",0.0351053159478435
+"drone-based surveillance","drone-based surveillance",0.0351053159478435
+"drones","drones",0.0351053159478435
+"incident detection","incident detection",0.0351053159478435
+"intelligent transportation system","intelligent transportation system",0.0351053159478435
+"population statistics","population statistics",0.0351053159478435
+"real-time traffic analyze","real-time traffic analyze",0.0351053159478435
+"traffic analysis","traffic analysis",0.0351053159478435
+"traffic flow prediction","traffic flow prediction",0.0351053159478435
+"unmanned aerial vehicle","unmanned aerial vehicle",0.0351053159478435
+"urban mobility monitoring","urban mobility monitoring",0.0351053159478435
+"video analytics","video analytics",0.0351053159478435
+"6g","6g",0.0341023069207623
+"deep neural networks","deep neural networks",0.0341023069207623
+"image segmentation","image segmentation",0.0341023069207623
+"speed up","speed up",0.0341023069207623
+"precision agriculture","precision agriculture",0.033099297893681
+"environmental management","environmental management",0.033099297893681
+"smartphones","smartphones",0.033099297893681
+"model","model",0.0320962888665998
+"adversarial machine learning","adversarial machine learning",0.0320962888665998
+"human activity recognition","human activity recognition",0.0320962888665998
+"model training","model training",0.0320962888665998
+"intelligence models","intelligence models",0.0310932798395186
+"wireless networks","wireless networks",0.0310932798395186
+"accident prevention","accident prevention",0.0310932798395186
+"accidents","accidents",0.0310932798395186
+"adas","adas",0.0310932798395186
+"automobile drivers","automobile drivers",0.0310932798395186
+"coral usb accelerator","coral usb accelerator",0.0310932798395186
+"fleet operations","fleet operations",0.0310932798395186
+"opencv","opencv",0.0310932798395186
+"raspberry pi","raspberry pi",0.0310932798395186
+"real-time detection","real-time detection",0.0310932798395186
+"smart traffic","smart traffic",0.0310932798395186
+"smart traffic management","smart traffic management",0.0310932798395186
+"traffic sign detection","traffic sign detection",0.0310932798395186
+"traffic signals","traffic signals",0.0310932798395186
+"traffic signs","traffic signs",0.0310932798395186
+"data driven","data driven",0.0300902708124373
+"ai","ai",0.0290872617853561
+"computing capability","computing capability",0.0290872617853561
+"video surveillance","video surveillance",0.0290872617853561
+"anomaly recognition","anomaly recognition",0.0290872617853561
+"brain","brain",0.0290872617853561
+"cloud computing architecture","cloud computing architecture",0.0290872617853561
+"cluster computing","cluster computing",0.0290872617853561
+"device as a services","device as a services",0.0290872617853561
+"disasters","disasters",0.0290872617853561
+"distributed architecture","distributed architecture",0.0290872617853561
+"edge and fog integration","edge and fog integration",0.0290872617853561
+"energy-efficient sensing","energy-efficient sensing",0.0290872617853561
+"environmental monitoring system","environmental monitoring system",0.0290872617853561
+"fog edge device as a service","fog edge device as a service",0.0290872617853561
+"health care","health care",0.0290872617853561
+"healthcare monitoring","healthcare monitoring",0.0290872617853561
+"heuristic algorithms","heuristic algorithms",0.0290872617853561
+"heuristic methods","heuristic methods",0.0290872617853561
+"intelligent surveillance systems","intelligent surveillance systems",0.0290872617853561
+"machine learning in wireless sensor network","machine learning in wireless sensor network",0.0290872617853561
+"metaheuristic","metaheuristic",0.0290872617853561
+"mobilenet-v3","mobilenet-v3",0.0290872617853561
+"quality of experience","quality of experience",0.0290872617853561
+"quality-of-service","quality-of-service",0.0290872617853561
+"real-time threat detection","real-time threat detection",0.0290872617853561
+"remote healthcare monitoring","remote healthcare monitoring",0.0290872617853561
+"sensing technology","sensing technology",0.0290872617853561
+"sensors network","sensors network",0.0290872617853561
+"smart surveillance systems","smart surveillance systems",0.0290872617853561
+"sustainable sensing technology","sustainable sensing technology",0.0290872617853561
+"wireless sensor","wireless sensor",0.0290872617853561
+"wireless sensor network","wireless sensor network",0.0290872617853561
+"xgboost","xgboost",0.0290872617853561
+"'current","'current",0.0280842527582748
+"public safety","public safety",0.0280842527582748
+"real-time data processing","real-time data processing",0.0280842527582748
+"adaptive communications","adaptive communications",0.0280842527582748
+"application programming interfaces (api)","application programming interfaces (api)",0.0280842527582748
+"autonomous agents","autonomous agents",0.0280842527582748
+"autonomous decision","autonomous decision",0.0280842527582748
+"autonomous decision-making","autonomous decision-making",0.0280842527582748
+"control systems","control systems",0.0280842527582748
+"cooperative multi-agent system","cooperative multi-agent system",0.0280842527582748
+"data handling","data handling",0.0280842527582748
+"decisions makings","decisions makings",0.0280842527582748
+"energy aware","energy aware",0.0280842527582748
+"energy-aware training","energy-aware training",0.0280842527582748
+"industrial electronics","industrial electronics",0.0280842527582748
+"intelligent agents","intelligent agents",0.0280842527582748
+"intelligent control","intelligent control",0.0280842527582748
+"low-power ai","low-power ai",0.0280842527582748
+"motion compensation","motion compensation",0.0280842527582748
+"multi agent systems","multi agent systems",0.0280842527582748
+"multiagent systems (mass)","multiagent systems (mass)",0.0280842527582748
+"nearest neighbor search","nearest neighbor search",0.0280842527582748
+"process control","process control",0.0280842527582748
+"sustainable computing","sustainable computing",0.0280842527582748
+"traffic control","traffic control",0.0280842527582748
+"video analysis","video analysis",0.0280842527582748
+"video cameras","video cameras",0.0280842527582748
+"video streaming","video streaming",0.0280842527582748
+"communication","communication",0.0270812437311936
+"collaborative learning","collaborative learning",0.0270812437311936
+"deep reinforcement learning","deep reinforcement learning",0.0270812437311936
+"edge impulse","edge impulse",0.0270812437311936
+"esp32cam","esp32cam",0.0270812437311936
+"feedback","feedback",0.0270812437311936
+"highway administration","highway administration",0.0270812437311936
+"incentive mechanism","incentive mechanism",0.0270812437311936
+"mobile computing","mobile computing",0.0270812437311936
+"route optimization","route optimization",0.0270812437311936
+"segregation (metallography)","segregation (metallography)",0.0270812437311936
+"traffic object detection","traffic object detection",0.0270812437311936
+"traffic objects","traffic objects",0.0270812437311936
+"travel time","travel time",0.0270812437311936
+"urban wastes","urban wastes",0.0270812437311936
+"vehicles detection","vehicles detection",0.0270812437311936
+"waste segregation","waste segregation",0.0270812437311936
+"design","design",0.0260782347041123
+"ai-based security","ai-based security",0.0260782347041123
+"arts computing","arts computing",0.0260782347041123
+"audio systems","audio systems",0.0260782347041123
+"audio-visual","audio-visual",0.0260782347041123
+"audio-visual intrusion detection system","audio-visual intrusion detection system",0.0260782347041123
+"critical infrastructures","critical infrastructures",0.0260782347041123
+"cybe-physical security in smart city","cybe-physical security in smart city",0.0260782347041123
+"cybe-resilience","cybe-resilience",0.0260782347041123
+"cyber-physical securities","cyber-physical securities",0.0260782347041123
+"demand prediction","demand prediction",0.0260782347041123
+"desalination","desalination",0.0260782347041123
+"digital governance","digital governance",0.0260782347041123
+"e-learning","e-learning",0.0260782347041123
+"edge ai for real-time surveillance","edge ai for real-time surveillance",0.0260782347041123
+"fuzzy inference","fuzzy inference",0.0260782347041123
+"fuzzy-logic","fuzzy-logic",0.0260782347041123
+"government data processing","government data processing",0.0260782347041123
+"gradient boosting","gradient boosting",0.0260782347041123
+"internet of thing network","internet of thing network",0.0260782347041123
+"intrusion detection systems","intrusion detection systems",0.0260782347041123
+"intrusion prevention","intrusion prevention",0.0260782347041123
+"kalman filters","kalman filters",0.0260782347041123
+"learning architectures","learning architectures",0.0260782347041123
+"machine learning architecture","machine learning architecture",0.0260782347041123
+"multi-modal","multi-modal",0.0260782347041123
+"multi-modal threat detection","multi-modal threat detection",0.0260782347041123
+"n-beat(neural base expansion analyze for time series forecasting)","n-beat(neural base expansion analyze for time series forecasting)",0.0260782347041123
+"network anomaly detection","network anomaly detection",0.0260782347041123
+"public works","public works",0.0260782347041123
+"quality assurance","quality assurance",0.0260782347041123
+"quality control","quality control",0.0260782347041123
+"real-time surveillance","real-time surveillance",0.0260782347041123
+"time series analysis","time series analysis",0.0260782347041123
+"time series forecasting","time series forecasting",0.0260782347041123
+"transformer-based network anomaly detection","transformer-based network anomaly detection",0.0260782347041123
+"water contamination","water contamination",0.0260782347041123
+"water demand","water demand",0.0260782347041123
+"water filtration","water filtration",0.0260782347041123
+"water quality","water quality",0.0260782347041123
+"water treatment","water treatment",0.0260782347041123
+"xgboost (extreme gradient boosting)","xgboost (extreme gradient boosting)",0.0260782347041123
+"graph neural networks","graph neural networks",0.0250752256770311
+"adaptive control systems","adaptive control systems",0.0250752256770311
+"adaptive traffic management","adaptive traffic management",0.0250752256770311
+"ai-driven threat mitigation","ai-driven threat mitigation",0.0250752256770311
+"bicycle monitoring","bicycle monitoring",0.0250752256770311
+"bicycles","bicycles",0.0250752256770311
+"blockchain federated learning","blockchain federated learning",0.0250752256770311
+"bot (internet)","bot (internet)",0.0250752256770311
+"botnet","botnet",0.0250752256770311
+"botnet detections","botnet detections",0.0250752256770311
+"car ownership","car ownership",0.0250752256770311
+"data acquisition","data acquisition",0.0250752256770311
+"digital storage","digital storage",0.0250752256770311
+"embedded machines","embedded machines",0.0250752256770311
+"holographic edge intelligence","holographic edge intelligence",0.0250752256770311
+"holography","holography",0.0250752256770311
+"human computer interaction","human computer interaction",0.0250752256770311
+"iot integration","iot integration",0.0250752256770311
+"iot network protection","iot network protection",0.0250752256770311
+"iot security","iot security",0.0250752256770311
+"lanthanum alloys","lanthanum alloys",0.0250752256770311
+"lstm","lstm",0.0250752256770311
+"network protection","network protection",0.0250752256770311
+"onnx optimization","onnx optimization",0.0250752256770311
+"planning process","planning process",0.0250752256770311
+"quantum efficiency","quantum efficiency",0.0250752256770311
+"quantum-inspired reinforcement learning","quantum-inspired reinforcement learning",0.0250752256770311
+"real-time anomaly detections","real-time anomaly detections",0.0250752256770311
+"real-world datasets","real-world datasets",0.0250752256770311
+"resources optimization","resources optimization",0.0250752256770311
+"risk analysis","risk analysis",0.0250752256770311
+"risk assessment","risk assessment",0.0250752256770311
+"risk forecasting","risk forecasting",0.0250752256770311
+"scalable cybersecurity","scalable cybersecurity",0.0250752256770311
+"school transportation safety","school transportation safety",0.0250752256770311
+"spatio-temporal models","spatio-temporal models",0.0250752256770311
+"spiking neural network","spiking neural network",0.0250752256770311
+"sporting goods","sporting goods",0.0250752256770311
+"statistical tests","statistical tests",0.0250752256770311
+"statistics","statistics",0.0250752256770311
+"sustainable transportation","sustainable transportation",0.0250752256770311
+"temporal convolutional network","temporal convolutional network",0.0250752256770311
+"threats mitigations","threats mitigations",0.0250752256770311
+"transportation safety","transportation safety",0.0250752256770311
+"visual data","visual data",0.0250752256770311
+"guns (armament)","guns (armament)",0.0240722166499498
+"mcu","mcu",0.0240722166499498
+"public security","public security",0.0240722166499498
+"top","top",0.0240722166499498
+"actuator control","actuator control",0.0230692076228686
+"byzantine resilience","byzantine resilience",0.0230692076228686
+"carbon emissions","carbon emissions",0.0230692076228686
+"carrier mobility","carrier mobility",0.0230692076228686
+"cloud-based","cloud-based",0.0230692076228686
+"co 2 emission","co 2 emission",0.0230692076228686
+"communication overheads","communication overheads",0.0230692076228686
+"compact machines","compact machines",0.0230692076228686
+"complex applications","complex applications",0.0230692076228686
+"computational linguistics","computational linguistics",0.0230692076228686
+"digital devices","digital devices",0.0230692076228686
+"digital ecosystem","digital ecosystem",0.0230692076228686
+"early fault","early fault",0.0230692076228686
+"electric vehicles","electric vehicles",0.0230692076228686
+"embedded ai","embedded ai",0.0230692076228686
+"environmental impact","environmental impact",0.0230692076228686
+"environmental parameter","environmental parameter",0.0230692076228686
+"flash memory","flash memory",0.0230692076228686
+"heterogeneous networks","heterogeneous networks",0.0230692076228686
+"hypervisions","hypervisions",0.0230692076228686
+"information systems","information systems",0.0230692076228686
+"intelligent decision-making","intelligent decision-making",0.0230692076228686
+"internet of thing fault detection","internet of thing fault detection",0.0230692076228686
+"interoperability","interoperability",0.0230692076228686
+"laws and legislation","laws and legislation",0.0230692076228686
+"learning frameworks","learning frameworks",0.0230692076228686
+"lossless","lossless",0.0230692076228686
+"measurements of","measurements of",0.0230692076228686
+"mobility","mobility",0.0230692076228686
+"monitoring control","monitoring control",0.0230692076228686
+"network evaluation","network evaluation",0.0230692076228686
+"network resilience","network resilience",0.0230692076228686
+"oriented systems","oriented systems",0.0230692076228686
+"performance and scalabilities","performance and scalabilities",0.0230692076228686
+"real time measurements","real time measurements",0.0230692076228686
+"regression analysis","regression analysis",0.0230692076228686
+"regression modelling","regression modelling",0.0230692076228686
+"secure aggregations","secure aggregations",0.0230692076228686
+"smart campus","smart campus",0.0230692076228686
+"smart devices","smart devices",0.0220661985957874
+"5g connectivity","5g connectivity",0.0220661985957874
+"bandwidth","bandwidth",0.0220661985957874
+"communication framework","communication framework",0.0220661985957874
+"communications modeling","communications modeling",0.0220661985957874
+"conservation","conservation",0.0220661985957874
+"critical entity","critical entity",0.0220661985957874
+"data throughput","data throughput",0.0220661985957874
+"decentralized machine learning","decentralized machine learning",0.0220661985957874
+"detection framework","detection framework",0.0220661985957874
+"distributed communications","distributed communications",0.0220661985957874
+"edge device","edge device",0.0220661985957874
+"global models","global models",0.0220661985957874
+"intelligent networking","intelligent networking",0.0220661985957874
+"intelligent networks","intelligent networks",0.0220661985957874
+"internet of thing communication network","internet of thing communication network",0.0220661985957874
+"internet of thing security","internet of thing security",0.0220661985957874
+"internet of things (iot)","internet of things (iot)",0.0220661985957874
+"intrusion-detection","intrusion-detection",0.0220661985957874
+"large datasets","large datasets",0.0220661985957874
+"machine learning applications","machine learning applications",0.0220661985957874
+"next generation networks","next generation networks",0.0220661985957874
+"performance study","performance study",0.0220661985957874
+"power management (telecommunication)","power management (telecommunication)",0.0220661985957874
+"quantization (signal)","quantization (signal)",0.0220661985957874
+"reinforcement learning method","reinforcement learning method",0.0220661985957874
+"road object detection","road object detection",0.0220661985957874
+"robustness optimizations","robustness optimizations",0.0220661985957874
+"service applications","service applications",0.0220661985957874
+"smart urban community","smart urban community",0.0220661985957874
+"specialized hardware","specialized hardware",0.0220661985957874
+"technical challenges","technical challenges",0.0220661985957874
+"threat prevention","threat prevention",0.0220661985957874
+"topology","topology",0.0220661985957874
+"urban community","urban community",0.0220661985957874
+"urban vehicles","urban vehicles",0.0220661985957874
+"vehicle density","vehicle density",0.0220661985957874
+"water quality monitoring","water quality monitoring",0.0220661985957874
+"wildlife conservation","wildlife conservation",0.0220661985957874
+"yolov12s","yolov12s",0.0220661985957874
+"city","city",0.0210631895687061
+"smart homes","smart homes",0.0210631895687061
+"activity recognition","activity recognition",0.0210631895687061
+"actuators","actuators",0.0210631895687061
+"actuators and sensors","actuators and sensors",0.0210631895687061
+"adaptive framework","adaptive framework",0.0210631895687061
+"air quality index","air quality index",0.0210631895687061
+"air quality indices","air quality indices",0.0210631895687061
+"blockchain security","blockchain security",0.0210631895687061
+"butterworth","butterworth",0.0210631895687061
+"butterworth filters","butterworth filters",0.0210631895687061
+"butterworth low-pass filter","butterworth low-pass filter",0.0210631895687061
+"cellulars","cellulars",0.0210631895687061
+"classification framework","classification framework",0.0210631895687061
+"cloud analytics","cloud analytics",0.0210631895687061
+"collaborative inference","collaborative inference",0.0210631895687061
+"computer hardware description languages","computer hardware description languages",0.0210631895687061
+"computer software reusability","computer software reusability",0.0210631895687061
+"de-noising","de-noising",0.0210631895687061
+"dynamic-adaptive","dynamic-adaptive",0.0210631895687061
+"efficientnetv2b2","efficientnetv2b2",0.0210631895687061
+"environmental pollutions","environmental pollutions",0.0210631895687061
+"fastapi","fastapi",0.0210631895687061
+"graph algorithms","graph algorithms",0.0210631895687061
+"inference engines","inference engines",0.0210631895687061
+"intelligent buildings","intelligent buildings",0.0210631895687061
+"internet of thing protocol","internet of thing protocol",0.0210631895687061
+"internet of thing system","internet of thing system",0.0210631895687061
+"lighting","lighting",0.0210631895687061
+"low pass filters","low pass filters",0.0210631895687061
+"low power transmissions","low power transmissions",0.0210631895687061
+"low-pass filters","low-pass filters",0.0210631895687061
+"media streaming","media streaming",0.0210631895687061
+"mobile telecommunication systems","mobile telecommunication systems",0.0210631895687061
+"model partitioning","model partitioning",0.0210631895687061
+"monitoring frameworks","monitoring frameworks",0.0210631895687061
+"multilayer neural networks","multilayer neural networks",0.0210631895687061
+"network-based","network-based",0.0210631895687061
+"open source software","open source software",0.0210631895687061
+"open systems","open systems",0.0210631895687061
+"pattern recognition","pattern recognition",0.0210631895687061
+"performance optimizations","performance optimizations",0.0210631895687061
+"post quantum cryptography","post quantum cryptography",0.0210631895687061
+"quality of service","quality of service",0.0210631895687061
+"react","react",0.0210631895687061
+"resourceconstrained devices","resourceconstrained devices",0.0210631895687061
+"secondary batteries","secondary batteries",0.0210631895687061
+"sensor platform","sensor platform",0.0210631895687061
+"smart manufacturing","smart manufacturing",0.0210631895687061
+"smart waste management","smart waste management",0.0210631895687061
+"supabase","supabase",0.0210631895687061
+"system throughput","system throughput",0.0210631895687061
+"throughput","throughput",0.0210631895687061
+"waiting time","waiting time",0.0210631895687061
+"zero-knowledge proofs","zero-knowledge proofs",0.0210631895687061
+"neural-network","neural-network",0.0200601805416249
+"5g","5g",0.0200601805416249
+"energy management","energy management",0.0200601805416249
+"ai scalability","ai scalability",0.0200601805416249
+"artificial life","artificial life",0.0200601805416249
+"bandwidth compression","bandwidth compression",0.0200601805416249
+"big data network","big data network",0.0200601805416249
+"computing infrastructures","computing infrastructures",0.0200601805416249
+"crowd density","crowd density",0.0200601805416249
+"crowd monitoring","crowd monitoring",0.0200601805416249
+"crowdsourcing","crowdsourcing",0.0200601805416249
+"data network","data network",0.0200601805416249
+"data sovereignty","data sovereignty",0.0200601805416249
+"data-intensive application","data-intensive application",0.0200601805416249
+"deep q-network","deep q-network",0.0200601805416249
+"density estimation","density estimation",0.0200601805416249
+"dis-tributed intelligence","dis-tributed intelligence",0.0200601805416249
+"energy consumption optimization","energy consumption optimization",0.0200601805416249
+"energy efficient","energy efficient",0.0200601805416249
+"energy-efficient design","energy-efficient design",0.0200601805416249
+"energy-efficient iot","energy-efficient iot",0.0200601805416249
+"hotspots","hotspots",0.0200601805416249
+"hybrid methodologies","hybrid methodologies",0.0200601805416249
+"intelligent robots","intelligent robots",0.0200601805416249
+"large lan-guage model","large lan-guage model",0.0200601805416249
+"large-scales","large-scales",0.0200601805416249
+"latency","latency",0.0200601805416249
+"lifecycle management","lifecycle management",0.0200601805416249
+"lightweight model","lightweight model",0.0200601805416249
+"matlab","matlab",0.0200601805416249
+"monitoring and management","monitoring and management",0.0200601805416249
+"natural resources management","natural resources management",0.0200601805416249
+"network slicing","network slicing",0.0200601805416249
+"optimization problems","optimization problems",0.0200601805416249
+"perception model","perception model",0.0200601805416249
+"performance","performance",0.0200601805416249
+"railway stations","railway stations",0.0200601805416249
+"real time perception","real time perception",0.0200601805416249
+"resource management","resource management",0.0200601805416249
+"service robots","service robots",0.0200601805416249
+"tensorrt","tensorrt",0.0200601805416249
+"traffic perception","traffic perception",0.0200601805416249
+"traffic services","traffic services",0.0200601805416249
+"under-constrained","under-constrained",0.0200601805416249
+"urban computing","urban computing",0.0200601805416249
+"urban traffic","urban traffic",0.0200601805416249
+"prediction","prediction",0.0190571715145436
+"acoustic waves","acoustic waves",0.0190571715145436
+"agricultural products","agricultural products",0.0190571715145436
+"agricultural technology","agricultural technology",0.0190571715145436
+"agriculture development","agriculture development",0.0190571715145436
+"artificial intelligence algorithms","artificial intelligence algorithms",0.0190571715145436
+"augmented reality","augmented reality",0.0190571715145436
+"beyond fifth-generation","beyond fifth-generation",0.0190571715145436
+"centralised","centralised",0.0190571715145436
+"climate change","climate change",0.0190571715145436
+"combinatorial optimization","combinatorial optimization",0.0190571715145436
+"computation offloading","computation offloading",0.0190571715145436
+"constrained hardware","constrained hardware",0.0190571715145436
+"data reduction","data reduction",0.0190571715145436
+"disaster response optimization","disaster response optimization",0.0190571715145436
+"disaster-response","disaster-response",0.0190571715145436
+"earthquakes","earthquakes",0.0190571715145436
+"economic opportunities","economic opportunities",0.0190571715145436
+"efficient-netv2","efficient-netv2",0.0190571715145436
+"electronic data interchange","electronic data interchange",0.0190571715145436
+"emergency services","emergency services",0.0190571715145436
+"energy  savings","energy  savings",0.0190571715145436
+"energy conservation","energy conservation",0.0190571715145436
+"energy-savings","energy-savings",0.0190571715145436
+"environmental conditions","environmental conditions",0.0190571715145436
+"global urbanization","global urbanization",0.0190571715145436
+"high demand","high demand",0.0190571715145436
+"incremental learning","incremental learning",0.0190571715145436
+"industrial iot","industrial iot",0.0190571715145436
+"integrated frameworks","integrated frameworks",0.0190571715145436
+"language model","language model",0.0190571715145436
+"large scale internet","large scale internet",0.0190571715145436
+"lorawan","lorawan",0.0190571715145436
+"low-cost sensors","low-cost sensors",0.0190571715145436
+"markov decision processes","markov decision processes",0.0190571715145436
+"markov processes","markov processes",0.0190571715145436
+"mobile augmented reality","mobile augmented reality",0.0190571715145436
+"mobile-computing","mobile-computing",0.0190571715145436
+"modal analysis","modal analysis",0.0190571715145436
+"models integration","models integration",0.0190571715145436
+"multi-modal sensor fusion","multi-modal sensor fusion",0.0190571715145436
+"multimodal sensor","multimodal sensor",0.0190571715145436
+"multisensor integration","multisensor integration",0.0190571715145436
+"municipal solid waste","municipal solid waste",0.0190571715145436
+"next generation internet","next generation internet",0.0190571715145436
+"numerical methods","numerical methods",0.0190571715145436
+"offloading models","offloading models",0.0190571715145436
+"pollution level","pollution level",0.0190571715145436
+"quality of life","quality of life",0.0190571715145436
+"real-time data","real-time data",0.0190571715145436
+"reinforcement learning approach","reinforcement learning approach",0.0190571715145436
+"resources allocation","resources allocation",0.0190571715145436
+"semantics","semantics",0.0190571715145436
+"sensor data fusion","sensor data fusion",0.0190571715145436
+"sensor fusion","sensor fusion",0.0190571715145436
+"smart farming","smart farming",0.0190571715145436
+"soil moisture","soil moisture",0.0190571715145436
+"sound vibrations","sound vibrations",0.0190571715145436
+"sustainable city","sustainable city",0.0190571715145436
+"sustainable urban development","sustainable urban development",0.0190571715145436
+"sustainable waste management","sustainable waste management",0.0190571715145436
+"tensorflow lite for microcontroller","tensorflow lite for microcontroller",0.0190571715145436
+"tensors","tensors",0.0190571715145436
+"urban air pollution","urban air pollution",0.0190571715145436
+"urban infrastructure","urban infrastructure",0.0190571715145436
+"vibrations analysis","vibrations analysis",0.0190571715145436
+"world population","world population",0.0190571715145436
+"young peoples","young peoples",0.0190571715145436
+"edge","edge",0.0180541624874624
+"scheme","scheme",0.0180541624874624
+"affective computing","affective computing",0.0180541624874624
+"computational loads","computational loads",0.0180541624874624
+"computing frameworks","computing frameworks",0.0180541624874624
+"constrained optimization","constrained optimization",0.0180541624874624
+"data-transmission","data-transmission",0.0180541624874624
+"detection methods","detection methods",0.0180541624874624
+"e health","e health",0.0180541624874624
+"edge sensing","edge sensing",0.0180541624874624
+"edge server","edge server",0.0180541624874624
+"embeddedml","embeddedml",0.0180541624874624
+"energy harvesting","energy harvesting",0.0180541624874624
+"energy harvesting systems","energy harvesting systems",0.0180541624874624
+"energy transfer","energy transfer",0.0180541624874624
+"gesture classifications","gesture classifications",0.0180541624874624
+"gesture detections","gesture detections",0.0180541624874624
+"health monitoring","health monitoring",0.0180541624874624
+"image information","image information",0.0180541624874624
+"learning techniques","learning techniques",0.0180541624874624
+"mental health","mental health",0.0180541624874624
+"operating costs","operating costs",0.0180541624874624
+"pavements","pavements",0.0180541624874624
+"pneumatic tubes","pneumatic tubes",0.0180541624874624
+"power vehicles","power vehicles",0.0180541624874624
+"radiofrequency technology","radiofrequency technology",0.0180541624874624
+"real-world","real-world",0.0180541624874624
+"rnn","rnn",0.0180541624874624
+"sensing platforms","sensing platforms",0.0180541624874624
+"teenager mental health","teenager mental health",0.0180541624874624
+"traffic monitoring","traffic monitoring",0.0180541624874624
+"traffic sensing","traffic sensing",0.0180541624874624
+"transmission costs","transmission costs",0.0180541624874624
+"vehicle speed","vehicle speed",0.0180541624874624
+"vehicle types","vehicle types",0.0180541624874624
+"wearable computers","wearable computers",0.0180541624874624
+"cities","cities",0.0170511534603811
+"smart cities","smart cities",0.0170511534603811
+"abnormal activity","abnormal activity",0.0170511534603811
+"activity detection","activity detection",0.0170511534603811
+"ambient intelligence","ambient intelligence",0.0170511534603811
+"bangladesh","bangladesh",0.0170511534603811
+"cloud servers","cloud servers",0.0170511534603811
+"connected systems","connected systems",0.0170511534603811
+"dangerous activity","dangerous activity",0.0170511534603811
+"deep learning model","deep learning model",0.0170511534603811
+"demand side management","demand side management",0.0170511534603811
+"disaggregation","disaggregation",0.0170511534603811
+"driver experience","driver experience",0.0170511534603811
+"driver licensing","driver licensing",0.0170511534603811
+"dynamic task processing","dynamic task processing",0.0170511534603811
+"dynamic tasks","dynamic tasks",0.0170511534603811
+"edge analytic","edge analytic",0.0170511534603811
+"edge clouds","edge clouds",0.0170511534603811
+"edge technology","edge technology",0.0170511534603811
+"edge–cloud collaboration","edge–cloud collaboration",0.0170511534603811
+"embedded computers","embedded computers",0.0170511534603811
+"energy disaggregation","energy disaggregation",0.0170511534603811
+"esp32 development board","esp32 development board",0.0170511534603811
+"geographic location","geographic location",0.0170511534603811
+"images segmentations","images segmentations",0.0170511534603811
+"internet of everything","internet of everything",0.0170511534603811
+"internet of things technologies","internet of things technologies",0.0170511534603811
+"jetson nano","jetson nano",0.0170511534603811
+"learn+","learn+",0.0170511534603811
+"management systems","management systems",0.0170511534603811
+"military electronic countermeasures","military electronic countermeasures",0.0170511534603811
+"military surveillance","military surveillance",0.0170511534603811
+"obstacle detectors","obstacle detectors",0.0170511534603811
+"open-source hardwares","open-source hardwares",0.0170511534603811
+"pedestrian safety","pedestrian safety",0.0170511534603811
+"priority assignment","priority assignment",0.0170511534603811
+"problem oriented languages","problem oriented languages",0.0170511534603811
+"public areas","public areas",0.0170511534603811
+"rapid expansion","rapid expansion",0.0170511534603811
+"real-time priority assignment","real-time priority assignment",0.0170511534603811
+"risk management","risk management",0.0170511534603811
+"risk perception","risk perception",0.0170511534603811
+"scalable systems","scalable systems",0.0170511534603811
+"security protection","security protection",0.0170511534603811
+"smart grid","smart grid",0.0170511534603811
+"smart power grids","smart power grids",0.0170511534603811
+"smart system","smart system",0.0170511534603811
+"space surveillance","space surveillance",0.0170511534603811
+"task-processing","task-processing",0.0170511534603811
+"transportation services","transportation services",0.0170511534603811
+"ultra-low power","ultra-low power",0.0170511534603811
+"unified architecture","unified architecture",0.0170511534603811
+"unified system","unified system",0.0170511534603811
+"video signal","video signal",0.0170511534603811
+"visually impaired","visually impaired",0.0170511534603811
+"visually impaired people","visually impaired people",0.0170511534603811
+"walkable footpath","walkable footpath",0.0170511534603811
+"wireless technologies","wireless technologies",0.0170511534603811
+"cloud","cloud",0.0160481444332999
+"deep","deep",0.0160481444332999
+"impact","impact",0.0160481444332999
+"migration","migration",0.0160481444332999
+"acoustic noise","acoustic noise",0.0160481444332999
+"ai systems","ai systems",0.0160481444332999
+"bandwidth consumption","bandwidth consumption",0.0160481444332999
+"batch sizes","batch sizes",0.0160481444332999
+"benchmark testing","benchmark testing",0.0160481444332999
+"benchmark tests","benchmark tests",0.0160481444332999
+"binary neural networks","binary neural networks",0.0160481444332999
+"bnn","bnn",0.0160481444332999
+"collective intelligences","collective intelligences",0.0160481444332999
+"communication cost","communication cost",0.0160481444332999
+"data science","data science",0.0160481444332999
+"delay-sensitive applications","delay-sensitive applications",0.0160481444332999
+"digital era","digital era",0.0160481444332999
+"distillation","distillation",0.0160481444332999
+"distillation method","distillation method",0.0160481444332999
+"distilleries","distilleries",0.0160481444332999
+"distributed intelligence","distributed intelligence",0.0160481444332999
+"electric power utilization","electric power utilization",0.0160481444332999
+"emerging applications","emerging applications",0.0160481444332999
+"end-devices","end-devices",0.0160481444332999
+"graph theory","graph theory",0.0160481444332999
+"hierarchical neural networks","hierarchical neural networks",0.0160481444332999
+"high quality","high quality",0.0160481444332999
+"image enhancement","image enhancement",0.0160481444332999
+"intelligent transportation","intelligent transportation",0.0160481444332999
+"introduction edge","introduction edge",0.0160481444332999
+"labeled data","labeled data",0.0160481444332999
+"lag-time","lag-time",0.0160481444332999
+"learning resource","learning resource",0.0160481444332999
+"learning strategy","learning strategy",0.0160481444332999
+"legacy approach","legacy approach",0.0160481444332999
+"machine learning models","machine learning models",0.0160481444332999
+"model accuracy","model accuracy",0.0160481444332999
+"model inference","model inference",0.0160481444332999
+"navigation systems","navigation systems",0.0160481444332999
+"network devices","network devices",0.0160481444332999
+"noise pollution","noise pollution",0.0160481444332999
+"occupancy detections","occupancy detections",0.0160481444332999
+"rapid rate","rapid rate",0.0160481444332999
+"realtime traffic flow","realtime traffic flow",0.0160481444332999
+"remote sensing","remote sensing",0.0160481444332999
+"remote-sensing","remote-sensing",0.0160481444332999
+"road anomaly detection","road anomaly detection",0.0160481444332999
+"self awareness","self awareness",0.0160481444332999
+"smart parking systems","smart parking systems",0.0160481444332999
+"spectrograms","spectrograms",0.0160481444332999
+"spectrographs","spectrographs",0.0160481444332999
+"swarm","swarm",0.0160481444332999
+"swarm intelligence","swarm intelligence",0.0160481444332999
+"system-on-chip","system-on-chip",0.0160481444332999
+"system-on-chip platforms","system-on-chip platforms",0.0160481444332999
+"systems performance","systems performance",0.0160481444332999
+"test platforms","test platforms",0.0160481444332999
+"traffic flow","traffic flow",0.0160481444332999
+"traffic flow information","traffic flow information",0.0160481444332999
+"traffic prediction","traffic prediction",0.0160481444332999
+"urban scale","urban scale",0.0160481444332999
+"weather forecasting","weather forecasting",0.0160481444332999
+"web application","web application",0.0160481444332999
+"web applications","web applications",0.0160481444332999
+"resource-allocation","resource-allocation",0.0150451354062187
+"artificial-intelligence","artificial-intelligence",0.0150451354062187
+"device","device",0.0150451354062187
+"ai model","ai model",0.0150451354062187
+"contrastive learning","contrastive learning",0.0150451354062187
+"forward algorithms","forward algorithms",0.0150451354062187
+"forward-forward algorithm","forward-forward algorithm",0.0150451354062187
+"operational efficiencies","operational efficiencies",0.0150451354062187
+"privacy-preserving ml","privacy-preserving ml",0.0150451354062187
+"research papers","research papers",0.0150451354062187
+"service delivery","service delivery",0.0150451354062187
+"smart solutions","smart solutions",0.0150451354062187
+"technical resources","technical resources",0.0150451354062187
+"traditional techniques","traditional techniques",0.0150451354062187
+"traffic detectors","traffic detectors",0.0150451354062187
+"training model","training model",0.0150451354062187
+"transport planning","transport planning",0.0150451354062187
+"video-based detection","video-based detection",0.0150451354062187
+"privacy","privacy",0.0140421263791374
+"classification","classification",0.0140421263791374
+"computing power","computing power",0.0140421263791374
+"surveillance","surveillance",0.0140421263791374
+"artificial intelligence as a service","artificial intelligence as a service",0.0140421263791374
+"binary classification","binary classification",0.0140421263791374
+"brownian bridge","brownian bridge",0.0140421263791374
+"brownian movement","brownian movement",0.0140421263791374
+"city management","city management",0.0140421263791374
+"classification models","classification models",0.0140421263791374
+"data compression ratio","data compression ratio",0.0140421263791374
+"edgeai","edgeai",0.0140421263791374
+"electronic health record","electronic health record",0.0140421263791374
+"location-based services","location-based services",0.0140421263791374
+"performance computing","performance computing",0.0140421263791374
+"power batteries","power batteries",0.0140421263791374
+"prediction tasks","prediction tasks",0.0140421263791374
+"raw sensor","raw sensor",0.0140421263791374
+"sensor systems","sensor systems",0.0140421263791374
+"services architectures","services architectures",0.0140421263791374
+"symbolic representation","symbolic representation",0.0140421263791374
+"time series classifications","time series classifications",0.0140421263791374
+"ultraml","ultraml",0.0140421263791374
+"vector space models","vector space models",0.0140421263791374
+"enabling technologies","enabling technologies",0.0130391173520562
+"camera-based","camera-based",0.0130391173520562
+"communication resources","communication resources",0.0130391173520562
+"detection system","detection system",0.0130391173520562
+"experimental evaluation","experimental evaluation",0.0130391173520562
+"garbage collection","garbage collection",0.0130391173520562
+"garbage detection","garbage detection",0.0130391173520562
+"intelligent applications","intelligent applications",0.0130391173520562
+"local government","local government",0.0130391173520562
+"machine learning methods","machine learning methods",0.0130391173520562
+"network condition","network condition",0.0130391173520562
+"prototype system","prototype system",0.0130391173520562
+"research interests","research interests",0.0130391173520562
+"software prototyping","software prototyping",0.0130391173520562
+"traditional approaches","traditional approaches",0.0130391173520562
+"wide area networks","wide area networks",0.0130391173520562
+"algorithm","algorithm",0.0120361083249749
+"health","health",0.0120361083249749
+"bandwidth optimization","bandwidth optimization",0.0120361083249749
+"data accuracy","data accuracy",0.0120361083249749
+"data fusion","data fusion",0.0120361083249749
+"industry 4.0","industry 4.0",0.0120361083249749
+"iot network","iot network",0.0120361083249749
+"latency reduction","latency reduction",0.0120361083249749
+"mobile iot","mobile iot",0.0120361083249749
+"process data","process data",0.0120361083249749
+"service","service",0.0120361083249749
+"smart transportation","smart transportation",0.0120361083249749
+"casablanca [morocco]","casablanca [morocco]",0.0110330992978937
+"convolutional neural-network","convolutional neural-network",0.0110330992978937
+"data streams","data streams",0.0110330992978937
+"developing world","developing world",0.0110330992978937
+"electricity consumption","electricity consumption",0.0110330992978937
+"energy management-systems","energy management-systems",0.0110330992978937
+"energy resource","energy resource",0.0110330992978937
+"energy use","energy use",0.0110330992978937
+"information","information",0.0110330992978937
+"intelligent","intelligent",0.0110330992978937
+"iot applications","iot applications",0.0110330992978937
+"learning algorithm","learning algorithm",0.0110330992978937
+"mobile edge","mobile edge",0.0110330992978937
+"morocco","morocco",0.0110330992978937
+"predictive maintenance","predictive maintenance",0.0110330992978937
+"rf","rf",0.0110330992978937
+"sdn","sdn",0.0110330992978937
+"semantic communication","semantic communication",0.0110330992978937
+"smart-city","smart-city",0.0110330992978937
+"software","software",0.0110330992978937
+"software-defined networking","software-defined networking",0.0110330992978937
+"technologies","technologies",0.0110330992978937
+"transportation system","transportation system",0.0110330992978937
+"wave-form","wave-form",0.0110330992978937
+"wifi","wifi",0.0110330992978937
+"wireless sensor networks","wireless sensor networks",0.0110330992978937
+"sensor","sensor",0.0100300902708124
+"qoe","qoe",0.0100300902708124
+"trends","trends",0.0100300902708124
+"access","access",0.00902708124373119
+"access-control","access-control",0.00902708124373119
+"aid","aid",0.00902708124373119
+"assistants","assistants",0.00902708124373119
+"blind","blind",0.00902708124373119
+"covid-19","covid-19",0.00902708124373119
+"explainable artificial-intelligence","explainable artificial-intelligence",0.00902708124373119
+"industrial internet","industrial internet",0.00902708124373119
+"localization","localization",0.00902708124373119
+"models","models",0.00902708124373119
+"noma","noma",0.00902708124373119
+"obstacle detection","obstacle detection",0.00902708124373119
+"of-the-art","of-the-art",0.00902708124373119
+"satellite","satellite",0.00902708124373119
+"seamless","seamless",0.00902708124373119
+"security","security",0.00902708124373119
+"threat","threat",0.00902708124373119
+"consumption","consumption",0.00802407221664995
+"devices","devices",0.00802407221664995
+"forecast","forecast",0.00802407221664995
+"generation","generation",0.00802407221664995
+"hardware","hardware",0.00802407221664995
+"industry","industry",0.00802407221664995
+"inference","inference",0.00802407221664995
+"network","network",0.00802407221664995
+"recognition","recognition",0.00802407221664995
+"regression","regression",0.00802407221664995
+"scene analysis","scene analysis",0.00802407221664995
+"mechanism","mechanism",0.00702106318956871
+"energy-efficient","energy-efficient",0.00702106318956871
+"health-care","health-care",0.00702106318956871
+"technological development","technological development",0.00702106318956871
+"technology adoption","technology adoption",0.00702106318956871
+"things aiot","things aiot",0.00702106318956871
+"things iot","things iot",0.00702106318956871
+"future","future",0.00601805416248746
+"transformer","transformer",0.00501504513540622
+"coverage","coverage",0.00501504513540622
+"deep learning approach","deep learning approach",0.00501504513540622
+"intrusion detection system","intrusion detection system",0.00501504513540622
+"people tracking","people tracking",0.00501504513540622
+"smart","smart",0.00501504513540622
+"algorithms","algorithms",0.00401203610832497
+"channel estimation","channel estimation",0.00401203610832497
+"compression algorithm","compression algorithm",0.00401203610832497
+"dengue-risk areas","dengue-risk areas",0.00401203610832497
+"massive mimo","massive mimo",0.00401203610832497
+"operating-systems","operating-systems",0.00401203610832497
+"strategy","strategy",0.00401203610832497
+"systems","systems",0.00401203610832497
+"vector","vector",0.00401203610832497
+"crack detection","crack detection",0.00300902708124373
+"data-collection","data-collection",0.00300902708124373
+"physical layer security","physical layer security",0.00300902708124373
+"fight recognition","fight recognition",0.00200601805416249
+"green internet","green internet",0.00200601805416249
